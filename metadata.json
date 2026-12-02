@@ -1,0 +1,6 @@
+{
+  "name": "CSE SL20 Analytics",
+  "description": "Colombo Stock Exchange S&P SL20 historical trends, next-day ML direction signals, and HAR intraday risk analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
